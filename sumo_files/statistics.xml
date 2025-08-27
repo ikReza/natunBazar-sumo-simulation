@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2025-08-23 21:13:51 by Eclipse SUMO GUI Version 1.21.0
+<sumoConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/sumoConfiguration.xsd">
+
+    <input>
+        <net-file value="E:\CE\Natun_Bazar_Traffic\sumo_files\network.net.xml"/>
+        <route-files value="E:\CE\Natun_Bazar_Traffic\sumo_files\routes_calibrated.rou.xml"/>
+        <additional-files value="E:\CE\Natun_Bazar_Traffic\sumo_files\busBay.add.xml"/>
+    </input>
+
+    <output>
+        <queue-output value="E:\CE\Natun_Bazar_Traffic\sumo_files\queue.xml"/>
+        <summary-output value="E:\CE\Natun_Bazar_Traffic\sumo_files\summary.xml"/>
+        <tripinfo-output value="E:\CE\Natun_Bazar_Traffic\sumo_files\tripinfo.xml"/>
+        <statistic-output value="E:\CE\Natun_Bazar_Traffic\sumo_files\statistics.xml"/>
+    </output>
+
+    <time>
+        <begin value="0"/>
+        <end value="3600"/>
+    </time>
+
+    <processing>
+        <ignore-route-errors value="true"/>
+        <collision.action value="warn"/>
+        <collision.mingap-factor value="0.1"/>
+        <time-to-teleport value="300"/>
+        <max-depart-delay value="120"/>
+    </processing>
+
+    <routing>
+        <device.rerouting.probability value="0.25"/>
+        <device.rerouting.period value="180"/>
+        <device.rerouting.adaptation-steps value="60"/>
+        <device.rerouting.adaptation-interval value="10"/>
+    </routing>
+
+    <report>
+        <duration-log.statistics value="true"/>
+    </report>
+
+</sumoConfiguration>
+-->
+
+<statistics xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/statistic_file.xsd">
+    <performance clockBegin="644596.55" clockEnd="648005.49" clockDuration="3408.93" traciDuration="0.00" realTimeFactor="0.02" vehicleUpdatesPerSecond="2.46" personUpdatesPerSecond="0.00" begin="0.00" end="84.00" duration="84.00"/>
+    <vehicles loaded="194" inserted="194" running="194" waiting="0"/>
+    <teleports total="0" jam="0" yield="0" wrongLane="0"/>
+    <safety collisions="0" emergencyStops="0" emergencyBraking="0"/>
+    <persons loaded="0" running="0" jammed="0"/>
+    <personTeleports total="0" abortWait="0" wrongDest="0"/>
+    <vehicleTripStatistics count="0" routeLength="0.00" speed="0.00" duration="0.00" waitingTime="0.00" timeLoss="0.00" departDelay="0.00" departDelayWaiting="-1.00" totalTravelTime="0.00" totalDepartDelay="0.00"/>
+    <pedestrianStatistics number="0" routeLength="0.00" duration="0.00" timeLoss="0.00"/>
+    <rideStatistics number="0"/>
+    <transportStatistics number="0"/>
+</statistics>

@@ -1,0 +1,9 @@
+{
+    "south_to_north": 0.9632352941176471,
+    "north_to_south": 1.0329557157569516,
+    "west_to_north": 0.999231950844854,
+    "east_to_south": 1.0,
+    "north_to_east": 1.1666666666666665,
+    "south_to_west": 0.999231950844854,
+    "east_to_east": 1.0
+}

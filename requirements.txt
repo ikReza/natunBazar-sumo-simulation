@@ -1,0 +1,8 @@
+pandas
+matplotlib
+seaborn
+plotly
+optuna
+traci
+sumolib
+scipy

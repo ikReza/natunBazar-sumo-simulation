@@ -1,0 +1,6 @@
+Vehicle Type,Aggressiveness (sigma),Speed Factor,Acceleration,Lane Change Pushiness
+rickshawDist,0.870,1.212,1.360,0.672
+motorcycleDist,0.750,1.309,3.122,0.848
+cngDist,0.528,1.205,1.985,0.691
+carDist,0.515,1.217,2.030,0.615
+busDist,0.399,1.146,1.149,0.760

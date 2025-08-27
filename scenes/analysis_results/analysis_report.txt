@@ -1,0 +1,59 @@
+SUMO Scenario Analysis Report
+========================================
+Generated on: 2025-08-23 12:11:40
+
+Scenario Summary:
+--------------------
+Scenario: Baseline
+  - Average Travel Time: 261.46 seconds
+  - Standard Deviation: 253.43 seconds
+  - Average Waiting Time: 73.67 seconds
+  - Total Trips: 7000
+  - Average Speed: 10.09 m/s
+  - Average Route Length: 1983.83 m
+
+Scenario: Lane Block
+  - Average Travel Time: 428.94 seconds
+  - Standard Deviation: 313.96 seconds
+  - Average Waiting Time: 166.96 seconds
+  - Total Trips: 6096
+  - Average Speed: 6.61 m/s
+  - Average Route Length: 1982.48 m
+
+Scenario: No Bus Stops
+  - Average Travel Time: 338.54 seconds
+  - Standard Deviation: 270.89 seconds
+  - Average Waiting Time: 92.79 seconds
+  - Total Trips: 6778
+  - Average Speed: 8.65 m/s
+  - Average Route Length: 1982.77 m
+
+Scenario: No Rickshaw
+  - Average Travel Time: 336.04 seconds
+  - Standard Deviation: 200.10 seconds
+  - Average Waiting Time: 120.37 seconds
+  - Total Trips: 5661
+  - Average Speed: 7.96 m/s
+  - Average Route Length: 1985.59 m
+
+Scenario: Combined Improvement Ns Rr
+  - Average Travel Time: 311.97 seconds
+  - Standard Deviation: 232.16 seconds
+  - Average Waiting Time: 84.59 seconds
+  - Total Trips: 6349
+  - Average Speed: 9.16 m/s
+  - Average Route Length: 1982.88 m
+
+Scenario: Combined Improvement All Rr
+  - Average Travel Time: 246.75 seconds
+  - Standard Deviation: 142.35 seconds
+  - Average Waiting Time: 56.98 seconds
+  - Total Trips: 6012
+  - Average Speed: 10.10 m/s
+  - Average Route Length: 1984.99 m
+
+Key Findings:
+---------------
+Best performing scenario: Combined Improvement All Rr (246.75s)
+Worst performing scenario: Lane Block (428.94s)
+Maximum improvement potential: 42.5%

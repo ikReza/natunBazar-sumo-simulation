@@ -1,0 +1,20 @@
+
+Calibration Iteration 1
+south_to_north: observed=1890, simulated=2040, error=7.9%
+north_to_south: observed=2070, simulated=1942, error=6.2%
+west_to_north: observed=650, simulated=651, error=0.2%
+east_to_south: observed=1050, simulated=1050, error=0.0%
+north_to_east: observed=1200, simulated=900, error=25.0%
+south_to_west: observed=650, simulated=651, error=0.2%
+east_to_east: observed=250, simulated=250, error=0.0%
+Average error: 5.6%
+Calibration converged ✓
+
+Final calibration factors:
+south_to_north: 0.963
+north_to_south: 1.033
+west_to_north: 0.999
+east_to_south: 1.000
+north_to_east: 1.167
+south_to_west: 0.999
+east_to_east: 1.000

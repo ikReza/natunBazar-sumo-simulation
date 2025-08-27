@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/sumoConfiguration.xsd">
+    <input>
+        <net-file value="network.net.xml"/> <!-- Path to the network file -->
+        <route-files value="original_routes.rou.xml"/> <!-- Path to the routes file -->
+        <additional-files value="busBay.add.xml"/>
+    </input>
+
+    <time>
+        <begin value="0"/> <!-- Simulation start time -->
+        <end value="3600"/> <!-- Simulation end time (1 hour) -->
+    </time>
+
+    <processing>
+        <ignore-route-errors value="true"/>
+        <time-to-teleport value="300"/> 
+        <max-depart-delay value="120"/> <!-- More realistic departure behavior -->
+        <!-- Enhanced collision detection for aggressive traffic -->
+        <collision.action value="warn"/>
+        <collision.mingap-factor value="0.1"/>
+    </processing>
+
+    <!-- Dynamic Traffic Assignment -->
+    <routing>
+        <device.rerouting.probability value="0.25"/>
+        <device.rerouting.period value="180"/>
+        <device.rerouting.adaptation-steps value="60"/>
+        <device.rerouting.adaptation-interval value="10"/>
+    </routing>
+
+    <output>
+        <tripinfo-output value="tripinfo.xml"/> <!-- Output file for trip statistics -->
+        <summary-output value="summary.xml"/> <!--Total inserted vehicles, running vehicles, waiting vehicles, etc. -->
+        <queue-output value="queue.xml"/>
+        <statistic-output value="statistics.xml"/>
+        <duration-log.statistics value="true"/>
+    </output>
+
+</configuration>

@@ -1,0 +1,17 @@
+{
+  "baseline_estimates": {
+    "avg_travel_time": 450.0,
+    "avg_waiting_time": 90.0,
+    "avg_speed": 8.5
+  },
+  "optimized_estimates": {
+    "avg_travel_time": 450.0,
+    "avg_waiting_time": 90.0,
+    "avg_speed": 8.5
+  },
+  "improvements": {
+    "avg_travel_time": 0.0,
+    "avg_waiting_time": 0.0,
+    "avg_speed": 0.0
+  }
+}

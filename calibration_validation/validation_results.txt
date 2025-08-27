@@ -1,0 +1,18 @@
+=== MODEL VALIDATION RESULTS ===
+
+Per-Route Metrics:
+south_to_north: APE=4.0%, GEH=1.73, Observed=1890, Simulated=1966
+north_to_south: APE=10.8%, GEH=4.77, Observed=2070, Simulated=2293
+west_to_north: APE=0.2%, GEH=0.04, Observed=650, Simulated=651
+east_to_south: APE=0.0%, GEH=0.00, Observed=1050, Simulated=1050
+north_to_east: APE=16.2%, GEH=5.84, Observed=1200, Simulated=1006
+south_to_west: APE=0.2%, GEH=0.04, Observed=650, Simulated=651
+east_to_east: APE=0.0%, GEH=0.00, Observed=250, Simulated=250
+
+Aggregate Metrics:
+Average APE: 4.5%
+Routes with GEH < 5: 85.7%
+Routes with GEH < 10: 100.0%
+
+Validation Assessment:
+Model validation PASSED ✓
